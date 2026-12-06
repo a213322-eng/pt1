@@ -27,7 +27,7 @@ ob_start();
 
         <hr>
 
-        <form action="<?= BASE_URL ?>productcontroller/save" method="post" class="needs-validation" novalidate>
+        <form action="" method="post" class="needs-validation" novalidate>
             <div class="row g-3">
                 <div class="col-md-3">
                     <label for="pid" class="form-label">Product ID <span class="text-danger" aria-hidden="true">*</span></label>
